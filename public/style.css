@@ -1,0 +1,289 @@
+/* Estilos básicos: centrar contenido y fondo celeste */
+body {
+    background-color: #bfffd4;/* celeste claro */
+    display: flex;
+    flex-direction: column;
+    align-items: center;/* centra horizontalmente */
+    justify-content: flex-start;
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+   
+}
+
+
+/* Estilo para h2 */
+h2 {
+    color: #004d99;/* azul oscuro */
+    text-align: center;
+    font-size: 2rem;
+    margin: 0.5rem 0;
+    
+}
+
+/* Estilo para h4 */
+h4 {
+    color: #ff69b4;/* rosa, para mantener armonía con el HTML */
+    text-align: center;
+    font-size: 1.05rem;
+    margin: 0.5rem 0;
+   
+}
+
+/* Estilo para el div de los input con el ID input-nombre*/
+#input-nombre {
+    background-color: #f7f7f7;/* COLOR FONDO BLANCO */
+
+    padding: 20px;/* EJEMPLO DE PADDING */
+    border-radius: 10px;/* EJEMPLO DE BORDES REDONDEADOS */
+
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);/* EJEMPLO DE SOMBRA */
+    width: 300px;/* EJEMPLO DE ANCHO */
+
+    margin-top: 20px;/* EJEMPLO DE MARGEN SUPERIOR */
+    margin-bottom: 20px;/* EJEMPLO DE MARGEN INFERIOR */
+
+    text-align: center; /*COLOCAR EL TEXTO EN EL CENTRO DEL CUADRO*/
+    margin: auto; /* Centra el formulario */
+}
+
+/* AQUI CENTRE LA IMAGEN */
+img {
+    /*width: 60px;
+    height: 60px;*/
+    display: block;
+    margin: auto;
+}
+
+section {
+    text-align: center;
+}
+
+input {
+    padding-top: 10px;
+}
+
+.diseñoDeInput {
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.botonCentrado {
+    margin-left: 30%;
+    background-color: rgb(34, 143, 24);
+    border: none;
+    color: white;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+aside {
+    color: blue;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+footer {
+    background-color: grey;
+    width: 100%;
+    text-align: center;
+}
+/* Estilos para el input de nombre asociado al Pattern*/
+input:valid {
+  background-color: palegreen;
+}
+
+input:invalid {
+  background-color: lightpink;
+}
+/*SEMANA 4*/
+/* ==========================================
+   1. RESET Y ESTILOS GENERALES
+   ========================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* Asegura que el layout pueda usar altura completa y permitir footer pegajoso */
+html, body {
+    height: 100%;
+}
+
+body {
+    display: flex; /* Permite colocar header/content/footer en columna */
+    flex-direction: column;
+    min-height: 100vh; /* Asegura mínimo alto de la ventana */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #2c3e50;
+    background-color: #f4f6f8;
+    line-height: 1.6;
+}
+
+/* ==========================================
+   2. ESTRUCTURA BASE (ESCRITORIO)
+   ========================================== */
+
+.header-principal {
+    background-color: #2980b9;
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-principal ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-principal a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Marca / logo en el header */
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand .logo {
+    height: 48px; /* Ajusta la altura del logo */
+    width: auto;
+    display: block;
+}
+
+.contenedor-principal {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    border: 1px solid #e1e4e8;
+    flex: 1; /* Ocupa el espacio disponible para empujar el footer hacia abajo */
+}
+
+.hero {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #eef2f7;
+    margin-bottom: 30px;
+    border-radius: 6px;
+}
+
+/* Flexbox para los servicios en línea */
+.grupo-servicios {
+    display: flex;
+    gap: 20px;
+}
+
+.tarjeta-servicio {
+    background-color: white;
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 6px;
+    flex: 1; /* Todas las tarjetas crecen por igual */
+    text-align: center;
+}
+
+.barra-lateral {
+    max-width: 1000px;
+    margin: 20px auto;
+    background-color: #fff3cd;
+    padding: 15px;
+    border: 1px solid #ffeeba;
+    text-align: center;
+    border-radius: 6px;
+}
+
+.pie-pagina {
+    text-align: center;
+    padding: 20px;
+    background-color: #2c3e50;
+    color: white;
+    margin-top: auto; /* En layouts flex, empuja el footer al final de la columna */
+}
+
+/*==========================================
+   3. DISEÑO RESPONSIVO (MOBILE)
+   ========================================== */
+
+/* Se activa cuando la pantalla es menor a 768px (Tablets y Celulares) */
+@media (max-width: 768px) {
+    
+    .header-principal {
+        flex-direction: column; /* Apila el logo sobre el menú */
+        text-align: center;
+        gap: 15px;
+    }
+
+    /* Logo más pequeño en móviles */
+    .brand .logo {
+        height: 40px;
+    }
+
+    .nav-principal ul {
+        flex-direction: column; /* Menú vertical */
+        gap: 10px;
+    }
+
+    .contenedor-principal {
+        margin: 10px; /* Menos margen en pantallas chicas */
+        padding: 15px;
+    }
+
+    .grupo-servicios {
+        flex-direction: column; /* Las tarjetas se apilan una debajo de otra */
+    }
+
+    .tarjeta-servicio {
+        flex: none; /* Desactiva el crecimiento igualitario horizontal */
+        width: 100%;
+    }
+
+    .hero h2 {
+        font-size: 22px; /* Título más pequeño para móviles */
+    }
+}
+
+
+/* Diseño general del formulario */
+form{
+    background-color: #f5f5f5; /* Color de fondo del formulario */
+    padding: 20px; /* Espacio interno entre el borde y el contenido */
+    border-radius: 10px; /* Bordes redondeados */
+    width: 300px; /* Ancho del formulario */
+    text-align: center; /*COLOCAR EL TEXTO EN EL CENTRO DEL CUADRO*/
+    margin: auto; /* Centra el formulario */
+}
+
+/* Diseño para las cajas de texto y área de texto */
+input, textarea{
+    width: 100%; /* Ocupa todo el ancho disponible */
+    padding: 10px; /* Espacio interno dentro de los campos */
+    margin-bottom: 10px; /* Espacio inferior entre cada campo */
+    text-align: center; /*COLOCAR EL TEXTO EN EL CENTRO DEL CUADRO*/
+    margin: auto; /* Centra el formulario */
+}
+
+/* Diseño del botón */
+button{
+    background-color: blueviolet; /* Color de fondo del botón */
+    color: white; /* Color del texto */
+    border: none; /* Elimina el borde predeterminado */
+    padding: 10px; /* Espacio interno del botón */
+    cursor: pointer; /* Cambia el cursor al pasar sobre el botón */
+    text-align: center; /*COLOCAR EL TEXTO EN EL CENTRO DEL CUADRO*/
+    margin: auto; /* Centra el formulario */
+}
